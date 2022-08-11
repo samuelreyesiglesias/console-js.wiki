@@ -15,4 +15,15 @@ console.warn("Hola este es un mensaje de Warning")
 
 
 
+console.groupCollapsed("click aquí para expandir");
+console.log("ahora me puedes ver"); 
+console.log("nuevo log"); 
+console.log("Log detallado #3");
+console.groupEnd();
+
+![image](https://user-images.githubusercontent.com/51006648/184224428-b43dc15b-48ff-4048-98f4-efbedfd49dd1.png)
+
+
+
+
 
