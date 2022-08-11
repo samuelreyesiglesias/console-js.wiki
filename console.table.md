@@ -25,6 +25,10 @@ console.groupEnd();
 
 
 
+console.assert(1>2,"Hola este es una prueba de Console Assert")
+
+![image](https://user-images.githubusercontent.com/51006648/184225231-c579e335-3e8e-4f01-85c4-497b9b5f9b17.png)
+
 
 
 
