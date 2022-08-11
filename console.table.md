@@ -31,4 +31,8 @@ console.assert(1>2,"Hola este es una prueba de Console Assert")
 
 
 
+console.dir(document.head);
+
+![image](https://user-images.githubusercontent.com/51006648/184225674-d2d74329-3a1c-4745-9e31-9d291c336403.png)
+
 
