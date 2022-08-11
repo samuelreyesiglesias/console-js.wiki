@@ -50,8 +50,9 @@ hello("Comunidad -");
 
 ![image](https://user-images.githubusercontent.com/51006648/184234893-f6a942c0-c912-4320-baeb-079f4a759745.png)
 
+console.error("Ha Ocurrido un error");
 
-
+![image](https://user-images.githubusercontent.com/51006648/184236539-ad2b8f30-746a-45e6-9ffe-8b8d7b0cce1b.png)
 
 
 
