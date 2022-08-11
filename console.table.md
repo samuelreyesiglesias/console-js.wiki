@@ -36,3 +36,22 @@ console.dir(document.head);
 ![image](https://user-images.githubusercontent.com/51006648/184225674-d2d74329-3a1c-4745-9e31-9d291c336403.png)
 
 
+
+function  hello(name)  {
+	console.count("Hola "  +  name);
+}
+
+hello("Alexander");
+hello("Alexander");
+hello("Alexander");
+hello("Comunidad -");
+hello("Alexander");
+hello("Comunidad -");
+
+![image](https://user-images.githubusercontent.com/51006648/184234893-f6a942c0-c912-4320-baeb-079f4a759745.png)
+
+
+
+
+
+
